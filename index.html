@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learned Warp-Equivariant Canonicalization for Multi-Modal Image Matching and Registration — Anton Frolov, Volker Rodehorst</title>
+  <meta name="description" content="Learned image canonicalization boosts multi-modal matching precision">
+  <meta name="author" content="Anton Frolov, Volker Rodehorst">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://xaf-cv.github.io/wec/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Learned Warp-Equivariant Canonicalization for Multi-Modal Image Matching and Registration">
+  <meta property="og:description" content="Learned image canonicalization boosts multi-modal matching precision">
+  <meta property="og:site_name" content="Bauhaus-Universität Weimar">
+  <meta property="og:url" content="https://xaf-cv.github.io/wec/">
+  <meta property="og:image" content="https://xaf-cv.github.io/wec/static/images/WEC_Poster_social_preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="741">
+  <meta property="og:image:alt" content="Learned Warp-Equivariant Canonicalization for Multi-Modal Image Matching and Registration — conference poster">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Learned Warp-Equivariant Canonicalization for Multi-Modal Image Matching and Registration">
+  <meta name="twitter:description" content="Learned image canonicalization boosts multi-modal matching precision">
+  <meta name="twitter:image" content="https://xaf-cv.github.io/wec/static/images/WEC_Poster_social_preview.jpg">
+  <meta name="citation_title" content="Learned Warp-Equivariant Canonicalization for Multi-Modal Image Matching and Registration">
+  <meta name="citation_author" content="Frolov, Anton">
+  <meta name="citation_author" content="Rodehorst, Volker">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_conference_title" content="ACCV 2026">
+  <meta name="citation_firstpage" content="623">
+  <meta name="citation_lastpage" content="641">
+  <meta name="citation_pdf_url" content="https://openaccess.thecvf.com/content/ACCV2026/papers/Frolov_Learned_Warp-Equivariant_Canonicalization_for_Multi-Modal_Image_Matching_and_Registration_ACCV_2026_paper.pdf">
+  <link rel="icon" type="image/png" href="static/images/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="static/images/favicon.svg">
+  <link rel="shortcut icon" href="static/images/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="static/images/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="WEC">
+  <link rel="manifest" href="static/images/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Learned Warp-Equivariant Canonicalization for Multi-Modal Image Matching and Registration", "description": "Learned image canonicalization boosts multi-modal matching precision", "author": [{"@type": "Person", "name": "Anton Frolov", "affiliation": {"@type": "Organization", "name": "Bauhaus-Universität Weimar"}}, {"@type": "Person", "name": "Volker Rodehorst", "affiliation": {"@type": "Organization", "name": "Bauhaus-Universität Weimar"}}], "datePublished": "2026-12", "pageStart": 623, "pageEnd": 641, "url": "https://xaf-cv.github.io/wec/", "image": "https://xaf-cv.github.io/wec/static/images/WEC_Poster_social_preview.jpg", "sameAs": "https://openaccess.thecvf.com/content/ACCV2026/html/Frolov_Learned_Warp-Equivariant_Canonicalization_for_Multi-Modal_Image_Matching_and_Registration_ACCV_2026_paper.html"}</script>
+</head>
+<body>
+  <main>
+    <header class="publication-header">
+      <div class="container">
+        <h1>Learned Warp-Equivariant Canonicalization for Multi-Modal Image Matching and Registration</h1>
+        <p class="authors"><a href="https://scholar.google.com/citations?user=pRXScjgAAAAJ&amp;hl=en">Anton Frolov</a>, <a href="https://scholar.google.com/citations?user=gHbZrk8AAAAJ&amp;hl=de&amp;oi=ao">Volker Rodehorst</a></p>
+        <p class="affiliation">Bauhaus-Universität Weimar</p>
+        <p class="venue">ACCV 2026</p>
+        <nav class="publication-links" aria-label="Publication resources">
+          <a class="button" href="https://openaccess.thecvf.com/content/ACCV2026/papers/Frolov_Learned_Warp-Equivariant_Canonicalization_for_Multi-Modal_Image_Matching_and_Registration_ACCV_2026_paper.pdf" target="_blank" rel="noopener">Paper</a>
+          <a class="button" href="https://openaccess.thecvf.com/content/ACCV2026/supplemental/Frolov_Learned_Warp-Equivariant_Canonicalization_ACCV_2026_supplemental.pdf" target="_blank" rel="noopener">Supplementary</a>
+          <a class="button" href="https://github.com/xaf-cv/warp-equivariant-canonicalization" target="_blank" rel="noopener">Code</a>
+          <a class="button" href="#" aria-disabled="true" tabindex="-1">Training Code</a>
+        </nav>
+      </div>
+    </header>
+    <section class="section video-section" aria-label="Multi-modal matching examples">
+      <div class="container">
+        <div class="carousel results-carousel" id="video-carousel" role="region" aria-roledescription="carousel" aria-label="Multi-modal matching examples">
+          <div class="item">
+            <figure class="video-frame">
+              <video src="static/videos/CART.mp4" poster="static/images/CART.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="CART"></video>
+              <figcaption class="carousel-status">1 / 19 — CART</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/DIML.mp4" poster="static/images/DIML.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="DIML"></video>
+              <figcaption class="carousel-status">2 / 19 — DIML</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/DIML-1.mp4" poster="static/images/DIML-1.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="DIML — 1"></video>
+              <figcaption class="carousel-status">3 / 19 — DIML — 1</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/DIML-2.mp4" poster="static/images/DIML-2.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="DIML — 2"></video>
+              <figcaption class="carousel-status">4 / 19 — DIML — 2</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/DSEC_city_02_a.mp4" poster="static/images/DSEC_city_02_a.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="DSEC — city_02_a"></video>
+              <figcaption class="carousel-status">5 / 19 — DSEC — city_02_a</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/DSEC_interlaken_00_c.mp4" poster="static/images/DSEC_interlaken_00_c.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="DSEC — interlaken_00_c"></video>
+              <figcaption class="carousel-status">6 / 19 — DSEC — interlaken_00_c</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/DSEC_thun_01_a.mp4" poster="static/images/DSEC_thun_01_a.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="DSEC — thun_01_a"></video>
+              <figcaption class="carousel-status">7 / 19 — DSEC — thun_01_a</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/Freiburg.mp4" poster="static/images/Freiburg.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="Freiburg"></video>
+              <figcaption class="carousel-status">8 / 19 — Freiburg</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/Freiburg-night.mp4" poster="static/images/Freiburg-night.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="Freiburg — night"></video>
+              <figcaption class="carousel-status">9 / 19 — Freiburg — night</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/KAIST.mp4" poster="static/images/KAIST.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="KAIST"></video>
+              <figcaption class="carousel-status">10 / 19 — KAIST</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/KAIST-1.mp4" poster="static/images/KAIST-1.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="KAIST — 1"></video>
+              <figcaption class="carousel-status">11 / 19 — KAIST — 1</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/METU_VisTir_cloudy.mp4" poster="static/images/METU_VisTir_cloudy.jpg" controls muted loop playsinline preload="none" width="1280" height="1204" aria-label="METU VisTIR — cloudy"></video>
+              <figcaption class="carousel-status">12 / 19 — METU VisTIR — cloudy</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/METU_VisTir_cloudy-4.mp4" poster="static/images/METU_VisTir_cloudy-4.jpg" controls muted loop playsinline preload="none" width="1280" height="1204" aria-label="METU VisTIR — cloudy 4"></video>
+              <figcaption class="carousel-status">13 / 19 — METU VisTIR — cloudy 4</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/METU_VisTir_cloudy-6.mp4" poster="static/images/METU_VisTir_cloudy-6.jpg" controls muted loop playsinline preload="none" width="1280" height="1204" aria-label="METU VisTIR — cloudy 6"></video>
+              <figcaption class="carousel-status">14 / 19 — METU VisTIR — cloudy 6</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/MS2.mp4" poster="static/images/MS2.jpg" controls muted loop playsinline preload="none" width="1280" height="1280" aria-label="MS2"></video>
+              <figcaption class="carousel-status">15 / 19 — MS2</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/MS2-evening.mp4" poster="static/images/MS2-evening.jpg" controls muted loop playsinline preload="none" width="1280" height="1280" aria-label="MS2 — evening"></video>
+              <figcaption class="carousel-status">16 / 19 — MS2 — evening</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/MS2-night.mp4" poster="static/images/MS2-night.jpg" controls muted loop playsinline preload="none" width="1280" height="1280" aria-label="MS2 — night"></video>
+              <figcaption class="carousel-status">17 / 19 — MS2 — night</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/SINTEL.mp4" poster="static/images/SINTEL.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="SINTEL"></video>
+              <figcaption class="carousel-status">18 / 19 — SINTEL</figcaption>
+            </figure>
+          </div>
+          <div class="item">
+            <figure class="video-frame">
+              <video data-src="static/videos/SINTEL-1.mp4" poster="static/images/SINTEL-1.jpg" controls muted loop playsinline preload="none" width="1280" height="1458" aria-label="SINTEL — 1"></video>
+              <figcaption class="carousel-status">19 / 19 — SINTEL — 1</figcaption>
+            </figure>
+          </div>
+        </div>
+        <p class="tldr"><strong>TL;DR:</strong> Learned image canonicalization boosts multi-modal matching precision</p>
+      </div>
+    </section>
+    <section class="section is-light" aria-labelledby="abstract-title">
+      <div class="container">
+        <div class="abstract">
+          <h2 id="abstract-title">Abstract</h2>
+          <p>Multi-modal image matching remains challenging since corresponding structures can exhibit substantially different appearance between sensing modalities. We propose Warp-Equivariant Canonicalization (WEC), a novel approach that learns to map entire images from heterogeneous modalities into a shared single-channel canonical modality. Canonical images are optimized to be robust against major appearance variations induced by camera warps and input modalities, such that challenging multi-modal multi-view matching and registration tasks become feasible. In our experiments, WEC achieves a mean 31.95 in-distribution AUC percentage point gain over the baseline case in multi-modal matching, a 43.73 in- and 37.01 out-of-distribution mean AUC point gain in our synthetic rigid-window registration protocol, and improves substantially over alternative solutions. WEC transfers well beyond its co-adapting matcher, significantly strengthening modern single-modality matchers in multi-modal setting without fine-tuning.</p>
+        </div>
+      </div>
+    </section>
+    <section class="hero is-small is-light">
+      <div class="hero-body">
+        <div class="container">
+          <h2 class="title">Poster</h2><iframe src="static/images/WEC_Poster_preview.jpg" width="100%" height="550" style="display:block; margin:0 auto; width:100%; max-width:900px; height:550px; border:0;"></iframe>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="BibTeX" aria-labelledby="bibtex-title">
+      <div class="container">
+        <div class="bibtex-header">
+          <h2 id="bibtex-title">BibTeX</h2>
+          <button type="button" id="copy-bibtex" class="copy-bibtex-btn" hidden>Copy</button>
+        </div>
+        <pre><code id="bibtex-code">@InProceedings{wec_2026,
+    author    = {Frolov, Anton and Rodehorst, Volker},
+    title     = {Learned Warp-Equivariant Canonicalization for Multi-Modal Image Matching and Registration},
+    booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
+    month     = {December},
+    year      = {2026},
+    pages     = {623-641}
+}</code></pre>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Academic Project Page Template</a>, adapted from the <a href="https://nerfies.github.io/">Nerfies</a> project page. The website template and its adaptations are licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.</p>
+    </div>
+  </footer>
+  <!-- Default Statcounter code for Learned Warp-Equivariant Canoni https://xaf-cv.github.io/wec/ -->
+  <script type="text/javascript">
+    var sc_project=13380869;
+    var sc_invisible=1;
+    var sc_security="a981d0b5";
+  </script>
+  <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
+  <noscript><div class="statcounter"><a title="Web Analytics" href="https://statcounter.com/" target="_blank" rel="noopener"><img class="statcounter" src="https://c.statcounter.com/13380869/0/a981d0b5/1/" alt="Web Analytics" referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+  <!-- End of Statcounter Code -->
+</body>
+</html>

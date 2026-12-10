@@ -1,0 +1,73 @@
+:root {
+  color-scheme: light;
+  --ink: #1e293b;
+  --muted: #64748b;
+  --blue: #2563eb;
+  --light: #f8fafc;
+  --line: #e2e8f0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 16px/1.65 Inter, 'Segoe UI', sans-serif;
+  background: #fff;
+}
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button, select { font: inherit; }
+button:not(:disabled), select { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+[hidden] { display: none !important; }
+.container { width: min(100% - 3rem, 960px); margin-inline: auto; }
+.publication-header { padding: 4rem 0 2.5rem; text-align: center; }
+h1 { margin: 0 0 1.75rem; font-size: clamp(2rem, 4.5vw, 3rem); font-weight: 800; line-height: 1.15; letter-spacing: -.025em; }
+.authors { margin: 0 0 .55rem; font-size: 1.25rem; font-weight: 600; }
+.affiliation { margin: 0; font-size: 1.125rem; }
+.venue { margin: 0; font-size: 1.125rem; }
+.publication-links { display: flex; justify-content: center; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0 0; }
+.button { display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 12px; background: var(--ink); color: #fff; padding: .65rem 1.2rem; font-weight: 600; line-height: 1.5; }
+.button:hover { background: var(--blue); text-decoration: none; }
+.button[aria-disabled="true"] { background: #e2e8f0; color: #64748b; cursor: not-allowed; text-decoration: none; }
+.tldr { margin: 2rem auto 0; font-size: 1.2rem; text-align: center; }
+.section { padding: 2.75rem 0; }
+.is-light { background: var(--light); border-block: 1px solid var(--line); }
+h2 { font-size: 1.85rem; line-height: 1.25; font-weight: 700; margin: 0 0 1.25rem; letter-spacing: -.02em; }
+.abstract { max-width: 780px; margin-inline: auto; }
+.abstract h2 { text-align: center; }
+.abstract p { margin: 0; text-align: justify; hyphens: auto; }
+.results-carousel { max-width: 900px; margin-inline: auto; overflow: hidden; }
+.results-carousel > .item:not(:first-child) { display: none; }
+.results-carousel .slider { overflow: hidden; padding-bottom: 1.75rem; }
+.video-frame { margin: 0; display: grid; justify-items: center; }
+.video-frame video { display: block; width: 100%; height: min(75vh, 760px); object-fit: contain; background: #111827; border-radius: 12px; }
+.carousel-status { margin: .7rem 0 0; text-align: center; color: var(--muted); font-size: .95rem; }
+.results-carousel .slider-pagination { display: flex; flex-wrap: wrap; gap: .25rem; padding: .25rem; }
+.results-carousel .slider-page { background: #cbd5e1; box-shadow: none; margin: 0; }
+.results-carousel .slider-page.is-active { background: var(--ink); }
+.results-carousel .slider-navigation-next, .results-carousel .slider-navigation-previous { z-index: 1; }
+.bibtex-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+.bibtex-header h2 { margin: 0; }
+.copy-bibtex-btn { border: 1px solid var(--line); background: white; color: var(--ink); border-radius: 8px; padding: .35rem .85rem; }
+.copy-bibtex-btn:hover { border-color: var(--blue); color: var(--blue); }
+pre { overflow-x: auto; padding: 1.25rem; margin: 0; background: var(--light); border: 1px solid var(--line); border-radius: 12px; font: .9rem/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; }
+footer { padding: 2rem 0; background: var(--light); border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+footer p { max-width: 780px; margin: 0 auto; }
+@media (max-width: 600px) {
+  .container { width: calc(100% - 2rem); }
+  .publication-header { padding-top: 2.5rem; }
+  .section { padding: 2rem 0; }
+  .abstract p { text-align: left; }
+  .video-frame video { height: auto; max-height: 72vh; aspect-ratio: 1280 / 1458; }
+  .publication-links { gap: .5rem; }
+  .button { padding-inline: .95rem; }
+}
+
+.poster-section { padding: 1.5rem; }
+.poster-section .container { width: auto; max-width: none; }
+.poster-section h2 { font-size: 2rem; line-height: 1.125; font-weight: 600; margin-bottom: 1.5rem; color: rgba(0, 0, 0, .7); }
+.poster-section iframe { display: block; width: 100%; max-width: 100%; height: 550px; margin-inline: auto; border: 0; }
+@media (max-width: 600px) { .poster-section iframe { height: min(550px, calc((100vw - 3rem) * 0.618)); } }
+@media (min-width: 1024px) { .poster-section .container { max-width: 960px; } }
+@media (min-width: 1216px) { .poster-section .container { max-width: 1152px; } }
+@media (min-width: 1408px) { .poster-section .container { max-width: 1344px; } }
